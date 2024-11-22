@@ -1,4 +1,5 @@
 ## Balance
-**/balance/currency** - This will return your TIX/ROBUX amount.\n
+**/balance/currency** - This will return your TIX/ROBUX amount.
+
 Example Response : 
 `{}`
